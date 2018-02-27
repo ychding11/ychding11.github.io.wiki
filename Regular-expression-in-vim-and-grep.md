@@ -49,10 +49,14 @@ Metacharacters coming with quantifiers give magic power in regular expression ma
 | \p | printable character                                | \P | like \p, but excluding digits |
 | \w | word character                                     | \W | non-word character            |
 
+### group and backreference
+We can group parts of the pattern expression enclosing them with "\(" and "\)" and refer to them inside the *replacement pattern* by their special number \1, \2 ... \9. Typical example is swapping first two words of the line: s:\(\w\+\)\(\s\+\)\(\w\+\):\3\2\1:
+
 ### reference
 - [vimregex](http://vimregex.com/). It is very usefull.
 - [vim regular expression](http://www.cnblogs.com/PegasusWang/p/3153300.html)
 - [vim doc](http://vimdoc.sourceforge.net/htmldoc/pattern.html)
 
+## grep
 
 
