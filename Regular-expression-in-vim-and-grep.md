@@ -9,7 +9,7 @@ Examples:
 |-------------|-----------------------------------------------------------------------------------------------------------------|
 | [^A-Z]      | not want to matched character.   "^" will lose its special meaning if it's not the first character in the range |
 | "[^"]\+"    | match quoted text                                                                                               |
-| \.\s\+[a-z] | match new sentence does not start with a capital letter. \. escape the special meaning of .                     |
+| \\.\s\+[a-z] | match new sentence does not start with a capital letter. \. escape the special meaning of .                     |
 
 ### vim regular expression quantifier and metacharacters
 
