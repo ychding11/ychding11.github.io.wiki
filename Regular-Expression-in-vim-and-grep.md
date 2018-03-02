@@ -50,7 +50,10 @@ Metacharacters coming with quantifiers give magic power in regular expression ma
 | \w | word character                                     | \W | non-word character            |
 
 ### group and backreference
-We can group parts of the pattern expression enclosing them with "\(" and "\)" and refer to them inside the *replacement pattern* by their special number \1, \2 ... \9. Typical example is swapping first two words of the line: s:\(\w\+\)\(\s\+\)\(\w\+\):\3\2\1:
+We can group parts of the pattern expression enclosing them with **"\("** and **"\)"** and refer to them inside the *replacement pattern* by their special number **\1, \2 ... \9**. Typical example is as following.
+
+> 1. swapping first two words of the line, `s:\(\w\+\)\(\s\+\)\(\w\+\):\3\2\1:`. In this example, it defines 3 pattern group: `\(\w\+\),\(\s\+\),\(\w\+\)`.
+> 2. add "()" to web link, `%s/\( http.*\)/(\1)/g`. In this example, it only defines 1 pattern group：`\( http.*\)`。 
 
 ### reference
 - [vimregex](http://vimregex.com/). It is very usefull.
