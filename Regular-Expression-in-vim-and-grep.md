@@ -1,4 +1,6 @@
 ## Vim
+### Usage Example
+- `:edit`, reload opened file after external application changes it.
 
 ### character range
 
@@ -59,6 +61,8 @@ We can group parts of the pattern expression enclosing them with **"\("** and **
 - [vimregex](http://vimregex.com/). It is very usefull.
 - [vim regular expression](http://www.cnblogs.com/PegasusWang/p/3153300.html)
 - [vim doc](http://vimdoc.sourceforge.net/htmldoc/pattern.html)
+
+***
 
 ## grep
 
