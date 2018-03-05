@@ -1,0 +1,10 @@
+- function `map(func, seq)`  The first argument func is the name of a function and the second a sequence (e.g. a list) seq. map() applies the function func to all the elements of the sequence seq. It returns a new list with the elements changed by func.
+
+- The function `filter(function, list)` offers an elegant way to filter out all the elements of a list, for which the function function returns True. 
+
+- The function` reduce(func, seq)` continually applies the function func() to the sequence seq. It returns a single value. 
+
+- The general syntax of a lambda function is quite simple: `lambda argument_list: expression`. The argument list consists of a comma separated list of arguments and the expression is an arithmetic expression using these arguments. You can assign the function to a variable to give it a name. 
+
+## reference
+- [Lambda, filter, reduce and map](https://www.python-course.eu/lambda.php)
