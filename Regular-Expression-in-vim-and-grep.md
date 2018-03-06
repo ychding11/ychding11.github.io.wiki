@@ -1,6 +1,8 @@
 ## Vim
 ### Usage Example
 - `:edit`, reload opened file after external application changes it.
+- `:only`, close split window, only keep current one.
+- `:qa`, close all split window.
 
 ### character range
 
