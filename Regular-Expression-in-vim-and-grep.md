@@ -4,6 +4,8 @@
 - `:only`, close split window, only keep current one.
 - `:qa`, close all split window.
 - `:!command`, execute shell command.
+- `:set expandtab`, automatically insert space characters whenever the tab key is pressed.
+- `:set tabstop=4`, control space number. **all the new tab characters entered will be changed to spaces. This will not affect the existing tab characters.**
 
 ### character range
 
@@ -64,6 +66,7 @@ We can group parts of the pattern expression enclosing them with **"\("** and **
 - [vimregex](http://vimregex.com/). It is very usefull.
 - [vim regular expression](http://www.cnblogs.com/PegasusWang/p/3153300.html)
 - [vim doc](http://vimdoc.sourceforge.net/htmldoc/pattern.html)
+- [vim converting tabs to spaces](http://vim.wikia.com/wiki/Converting_tabs_to_spaces)
 
 ***
 
