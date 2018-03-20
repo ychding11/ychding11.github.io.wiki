@@ -6,6 +6,8 @@
 - `:!command`, execute shell command.
 - `:set expandtab`, automatically insert space characters whenever the tab key is pressed.
 - `:set tabstop=4`, control space number. **all the new tab characters entered will be changed to spaces. This will not affect the existing tab characters.**
+- `grep -h`, suppress file path on output.
+- `grep -o`, only output matched.
 
 ### character range
 
