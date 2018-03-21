@@ -8,6 +8,7 @@
 - `:set tabstop=4`, control space number. **all the new tab characters entered will be changed to spaces. This will not affect the existing tab characters.**
 - `grep -h`, suppress file path on output.
 - `grep -o`, only output matched.
+- **printf 'Welcome %d\n' `seq 1 4`**, shell command to construct a string like function **prinf()** in c stdlib. `` is used to reference command result. This command is much like a single line for loop.
 
 ### character range
 
