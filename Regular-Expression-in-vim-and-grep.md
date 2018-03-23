@@ -10,6 +10,7 @@
 - `grep -o`, only output matched.
 - grep has no meta character **'\s'**.
 - **printf 'Welcome %d\n' `seq 1 4`**, shell command to construct a string like function **prinf()** in c stdlib. `` is used to reference command result in **_tcsh_**. This command is much like a single line for loop. _**How does tcsh interpret this command?**_
+- `cat temp.txt | sort | uniq -c`, show duplicate lines and their occurrences.
 
 ### character range
 
