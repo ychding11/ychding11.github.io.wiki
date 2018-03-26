@@ -4,6 +4,7 @@
 
 ## Reference
 - [ffmpeg manual](http://www.ffmpeg.org/ffmpeg.html)
+- [simple-free-screen-capture-with-ffmpeg-gdigrab](https://medium.com/@colten_jackson/simple-free-screen-capture-with-ffmpeg-3aeddbeb161b)
 - [stream-your-windows-desktop-using-ffmpeg](http://nerdlogger.com/2011/11/03/stream-your-windows-desktop-using-ffmpeg/)
 - [Screen Capture DirectShow source filter](http://www.umediaserver.net/components/index.html)
 - [ts-transport-stream-mpts-spts](https://www.headendinfo.com/ts-transport-stream-mpts-spts/)
