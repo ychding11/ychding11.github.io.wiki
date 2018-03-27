@@ -9,7 +9,7 @@ After testing with **ffplay**, I found the following:
 1. "UScreenCapture" current frame overlaps previos one, lots of artifacts.
 1. visible playback stalling
 
-Audio, video and metadata is interleaved together to create files, this process is called multiplexing.
+Audio, video and metadata is interleaved together to create files, this process is called multiplexing.  Blu-ray uses MPEG Transport Stream for its content. Because MPEG Transport Stream can carry multiple ‘programs’ in a single container. Don’t confuse the word MPEG with MPEG-1, MPEG-2, MPEG-4, etc. The latter are compression specifications, while PS and TS are container formats. Containers have nothing to do with video quality.
 
 ## Reference
 - [ffmpeg manual](http://www.ffmpeg.org/ffmpeg.html)
