@@ -1,6 +1,11 @@
 ## ffmpeg stream
 - unicast a video file, it's just streaming, no encode or transcode.`ffmpeg -re -i input_file.mp4 -c copy -f mpegts udp://192.168.2.10:1234`
-- unicast window destop,`ffmpeg -f dshow  -i video="UScreenCapture"  -r 15 -vcodec mpeg4 -q 12 -f mpegts udp://192.168.1.7:6666?pkt_size=188?buffer_size=65535`
+- unicast window destop with UScreenCapture,`ffmpeg -f dshow  -i video="UScreenCapture"  -r 15 -vcodec mpeg4 -q 12 -f mpegts udp://192.168.1.7:6666?pkt_size=188?buffer_size=65535`
+- unicast window destop with gdigrab, `ffmpeg -f gdigrab -i desktop -r 15 -vcodec mpeg4 -q 12 -f mpegts udp://192.168.1.7:6666?pkt_size=188?buffer_size=65535`
+
+After testing, I found the following:
+1. Both UScreenCapture" and "gdigrab" have a big latency, about 5 sends.
+1. "UScreenCapture" is not as good as "gdigrab". "UScreenCapture" is fuzzier.
 
 ## Reference
 - [ffmpeg manual](http://www.ffmpeg.org/ffmpeg.html)
