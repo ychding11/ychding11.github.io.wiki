@@ -7,6 +7,9 @@ After testing with **ffplay**, I found the following:
 1. Both UScreenCapture" and "gdigrab" have a big latency, about 5 sends.
 1. "UScreenCapture" is not as good as "gdigrab". "UScreenCapture" is fuzzier.
 1. "UScreenCapture" current frame overlaps previos one, lots of artifacts.
+1. visible playback stalling
+
+Audio, video and metadata is interleaved together to create files, this process is called multiplexing.
 
 ## Reference
 - [ffmpeg manual](http://www.ffmpeg.org/ffmpeg.html)
