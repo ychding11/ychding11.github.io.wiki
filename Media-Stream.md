@@ -6,6 +6,7 @@
 After testing, I found the following:
 1. Both UScreenCapture" and "gdigrab" have a big latency, about 5 sends.
 1. "UScreenCapture" is not as good as "gdigrab". "UScreenCapture" is fuzzier.
+1. "UScreenCapture" current frame overlaps previos one.
 
 ## Reference
 - [ffmpeg manual](http://www.ffmpeg.org/ffmpeg.html)
