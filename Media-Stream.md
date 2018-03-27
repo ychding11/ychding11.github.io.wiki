@@ -11,6 +11,9 @@ After testing with **ffplay**, I found the following:
 
 Audio, video and metadata is interleaved together to create files, this process is called multiplexing.  Blu-ray uses MPEG Transport Stream for its content. Because MPEG Transport Stream can carry multiple ‘programs’ in a single container. Don’t confuse the word MPEG with MPEG-1, MPEG-2, MPEG-4, etc. The latter are compression specifications, while PS and TS are container formats. Containers have nothing to do with video quality.
 
+## Hardware Accelarate
+` ffmpeg -h encoder=h264_nvenc` and  `ffmpeg -h encoder=h264_nvenc` check hardware encoder detailed infomation. See [ffmpeg HWAccelIntro](https://trac.ffmpeg.org/wiki/HWAccelIntro) for details.
+
 ## Reference
 - [ffmpeg manual](http://www.ffmpeg.org/ffmpeg.html)
 - [ffmpeg-devices](http://www.ffmpeg.org/ffmpeg-devices.html)
