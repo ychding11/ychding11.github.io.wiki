@@ -1,8 +1,13 @@
 ## ffmpeg stream
 - unicast a video file, it's just streaming, no encode or transcode.
-   > `ffmpeg -re -i input_file.mp4 -c copy -f mpegts udp://192.168.2.10:1234`
+  > `ffmpeg -re -i input_file.mp4 -c copy -f mpegts udp://192.168.2.10:6666?pkt_size=188?buffer_size=65535`    
+  > `ffmpeg.exe -ss 0:2:00 -i VEC093C.mp4 -t 0:5:0  -f mpegts udp://192.168.1.15:6666?pkt_size=188?buffer_size=65535 -re`
+    - playback by ffplay, video quality is low.
+    - cannot random play.
 - grab a piece of video.
    > `ffmpeg -ss 03:15:00 -i input.mp4 -t 00:48:00 -vcodec copy -acodec copy output.mp4`
+- transcode video with hardware encoder and decoder.
+  > `ffmpeg.exe -hwaccel cuvid -c:v h264_cuvid -ss 0:2:00 -i test.mp4 -t 0:5:0 -c:v hevc_nvenc -preset slow output.mkv`
 - unicast window destop with UScreenCapture,
    > `ffmpeg -f dshow  -i video="UScreenCapture"  -r 15 -vcodec mpeg4 -q 12 -f mpegts udp://192.168.1.7:6666?pkt_size=188?buffer_size=65535`
 - unicast window destop with gdigrab, 
