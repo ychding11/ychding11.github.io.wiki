@@ -8,16 +8,16 @@
    > `ffmpeg -ss 03:15:00 -i input.mp4 -t 00:48:00 -vcodec copy -acodec copy output.mp4`
 - transcode video with hardware encoder and decoder.
   > `ffmpeg.exe -hwaccel cuvid -c:v h264_cuvid -ss 0:2:00 -i test.mp4 -t 0:5:0 -c:v hevc_nvenc -preset slow output.mkv`
-- unicast window destop with UScreenCapture,
-   > `ffmpeg -f dshow  -i video="UScreenCapture"  -r 15 -vcodec mpeg4 -q 12 -f mpegts udp://192.168.1.7:6666?pkt_size=188?buffer_size=65535`
-- unicast window destop with gdigrab, 
-   > `ffmpeg -f gdigrab -i desktop -r 15 -vcodec mpeg4 -q 12 -f mpegts udp://192.168.1.7:6666?pkt_size=188?buffer_size=65535`
-
-After testing with **ffplay**, I found the following:
-1. Both "UScreenCapture" and "gdigrab" have a big latency, about 5 sends.
-1. "UScreenCapture" is much fuzzier than "gdigrab".
-1. "UScreenCapture" has bad quality, lots of artifacts.
-1. visible playback stalling
+- unicast windows destop
+    - unicast window destop with UScreenCapture,
+      > `ffmpeg -f dshow  -i video="UScreenCapture"  -r 15 -vcodec mpeg4 -q 12 -f mpegts udp://192.168.1.7:6666?pkt_size=188?buffer_size=65535`
+    - unicast window destop with gdigrab, 
+      > `ffmpeg -f gdigrab -i desktop -r 15 -vcodec mpeg4 -q 12 -f mpegts udp://192.168.1.7:6666?pkt_size=188?buffer_size=65535`
+    - testing with **ffplay**, I found the following:
+        1. Both "UScreenCapture" and "gdigrab" have a big latency, about 5 sends.
+        1. "UScreenCapture" is much fuzzier than "gdigrab".
+        1. "UScreenCapture" has bad quality, lots of artifacts.
+        1. visible playback stalling
 
 Audio, video and metadata is interleaved together to create files, this process is called multiplexing.  Blu-ray uses MPEG Transport Stream for its content. Because MPEG Transport Stream can carry multiple ‘programs’ in a single container. Don’t confuse the word MPEG with MPEG-1, MPEG-2, MPEG-4, etc. The latter are compression specifications, while PS and TS are container formats. Containers have nothing to do with video quality.
 
