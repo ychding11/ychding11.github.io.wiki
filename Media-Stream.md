@@ -1,6 +1,8 @@
 ## ffmpeg stream
 - unicast a video file, it's just streaming, no encode or transcode.
    > `ffmpeg -re -i input_file.mp4 -c copy -f mpegts udp://192.168.2.10:1234`
+- grab a piece of video.
+   > `ffmpeg -ss 03:15:00 -i input.mp4 -t 00:48:00 -vcodec copy -acodec copy output.mp4`
 - unicast window destop with UScreenCapture,
    > `ffmpeg -f dshow  -i video="UScreenCapture"  -r 15 -vcodec mpeg4 -q 12 -f mpegts udp://192.168.1.7:6666?pkt_size=188?buffer_size=65535`
 - unicast window destop with gdigrab, 
