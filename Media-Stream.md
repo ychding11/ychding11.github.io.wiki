@@ -2,10 +2,16 @@
 - unicast a video file, it's just streaming, no encode or transcode.
   > `ffmpeg -re -i input_file.mp4 -c copy -f mpegts udp://192.168.2.10:6666?pkt_size=188?buffer_size=65535`    
   > `ffmpeg.exe -ss 0:2:00 -i VEC093C.mp4 -t 0:5:0  -f mpegts udp://192.168.1.15:6666?pkt_size=188?buffer_size=65535 -re`
+  
+  They have the following problems:
     - playback by ffplay, video quality is low.
     - cannot random play.
 - grab a piece of video.
    > `ffmpeg -ss 03:15:00 -i input.mp4 -t 00:48:00 -vcodec copy -acodec copy output.mp4`
+- use filter
+  > `ffplay.exe -vf "scale=-1:720,format=yuv420p"  test.mp4`    
+    - `-vf` is alias for `-filter:v`.
+    - `-1` is to calcuate a value to match height 720.
 - transcode video with hardware encoder and decoder.
   > `ffmpeg.exe -hwaccel cuvid -c:v h264_cuvid -ss 0:2:00 -i test.mp4 -t 0:5:0 -c:v hevc_nvenc -preset slow output.mkv`
 - unicast windows destop
