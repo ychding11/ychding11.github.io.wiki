@@ -1,17 +1,32 @@
 ## Vim
-### Usage Example
+### vim Example
 - `:edit`, reload opened file after external application changes it.
-- `:only`, close split window, only keep current one.
-- `:qa`, close all split window.
-- `:!command`, execute shell command.
-- `:set expandtab`, automatically insert space characters whenever the tab key is pressed.
-- `:set tabstop=4`, control space number. **all the new tab characters entered will be changed to spaces. This will not affect the existing tab characters.**
-- `grep -h`, suppress file path on output.
-- `grep -o`, only output matched.
-- grep has no meta character **'\s'**.
-- **printf 'Welcome %d\n' `seq 1 4`**, shell command to construct a string like function **prinf()** in c stdlib. `` is used to reference command result in **_tcsh_**. This command is much like a single line for loop. _**How does tcsh interpret this command?**_
-- `cat temp.txt | sort | uniq -c`, show duplicate lines and their occurrences.
-- `ffmpeg -f gdigrab -i desktop -framerate 10 -vcodec libx264 desktop.mp4`
+- close split window, only keep current one.
+  > `:only` 
+- close all split windows.
+  > `:qa` 
+- execute shell command in vim.
+  > `:!command`
+- automatically insert space characters whenever the tab key is pressed.
+  > `:set expandtab`
+- control space number. **all the new tab characters entered will be changed to spaces.But not affect the existing tab characters.**
+  > `:set tabstop=4`
+
+### grep Example
+- grep's regular expression has no meta character **'\s'**.
+- suppress file path on output.
+  > `grep -h`
+- only output matched.
+  > `grep -o`
+
+### other Example
+- shell command to construct a string like function **prinf()** in c stdlib. 
+  > **printf 'Welcome %d\n' `seq 1 4`**
+    - `` is used to reference command result in **_tcsh_**. 
+    - This command is much like a single line for loop.
+    - _**How does tcsh interpret this command?**_
+- commands to list duplicate lines and their occurrences.
+  > `cat temp.txt | sort | uniq -c`
 
 ### character range
 
