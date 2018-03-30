@@ -7,8 +7,12 @@
     - playback by ffplay, video quality is low.
     - cannot random play.
 - grab a piece of video.
-   > `ffmpeg -ss 03:15:00 -i input.mp4 -t 00:48:00 -vcodec copy -acodec copy output.mp4`
-- use filter
+  > `ffmpeg -ss 03:15:00 -i input.mp4 -t 00:48:00 -vcodec copy -acodec copy output.mp4`    
+  >  The single output from the filter graph will be added to the output file automatically.    
+     see [ffmpeg document](http://www.ffmpeg.org/ffmpeg.html) for details about `-filter_complex` option of ffmpeg.
+- overlay an image over video
+  > `ffmpeg.exe -i output.mp4  -i mytest.png -filter_complex 'overlay' overlay-output.mp4`
+- scale video by filter
   > `ffplay.exe -vf "scale=-1:720,format=yuv420p"  test.mp4`    
     - `-vf` is alias for `-filter:v`.
     - `-1` is to calcuate a value to match height 720.
