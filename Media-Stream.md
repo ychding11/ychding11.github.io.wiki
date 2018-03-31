@@ -48,6 +48,7 @@
 ## Reference
 - [ffmpeg manual](http://www.ffmpeg.org/ffmpeg.html)
 - [ffmpeg-devices](http://www.ffmpeg.org/ffmpeg-devices.html)
+- [ffmpeg filter graph @youtube](https://www.youtube.com/watch?v=hElDsyuAQDA)
 - [simple-free-screen-capture-with-ffmpeg-gdigrab](https://medium.com/@colten_jackson/simple-free-screen-capture-with-ffmpeg-3aeddbeb161b)
 - [stream-your-windows-desktop-using-ffmpeg](http://nerdlogger.com/2011/11/03/stream-your-windows-desktop-using-ffmpeg/)
 - [Screen Capture DirectShow source filter](http://www.umediaserver.net/components/index.html)
