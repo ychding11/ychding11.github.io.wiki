@@ -16,6 +16,8 @@
   > `ffplay.exe -vf "scale=-1:720,format=yuv420p"  test.mp4`    
     - `-vf` is alias for `-filter:v`.
     - `-1` is to calcuate a value to match height 720.
+- draw text to video by filter.
+  > `ffmpeg -i desktop.mp4 -vf "[in]drawtext=fontfile=fontsize=40:fontcolor=yellow:x=(w-text_w)/2:y=h/2:textfile='test.txt':fontfile=c\\:/Windows/Fonts/arial.ttf:enable='between(t,5,15)' [out]" -c:v libx264 -t 20 output.mp4`
 - transcode video with hardware encoder and decoder.
   > `ffmpeg.exe -hwaccel cuvid -c:v h264_cuvid -ss 0:2:00 -i test.mp4 -t 0:5:0 -c:v hevc_nvenc -preset slow output.mkv`
 - unicast windows destop
