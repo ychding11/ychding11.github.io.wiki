@@ -12,12 +12,14 @@
      see [ffmpeg document](http://www.ffmpeg.org/ffmpeg.html) for details about `-filter_complex` option of ffmpeg.
 - overlay an image over video
   > `ffmpeg.exe -i output.mp4  -i mytest.png -filter_complex 'overlay' overlay-output.mp4`
-- scale video by filter
+- scale video by filter **scale**.
   > `ffplay.exe -vf "scale=-1:720,format=yuv420p"  test.mp4`    
     - `-vf` is alias for `-filter:v`.
     - `-1` is to calcuate a value to match height 720.
-- draw text to video by filter.
+- draw text to video by filter **drawtext**.
   > `ffmpeg -i desktop.mp4 -vf "[in]drawtext=fontfile=fontsize=40:fontcolor=yellow:x=(w-text_w)/2:y=h/2:textfile='test.txt':fontfile=c\\:/Windows/Fonts/arial.ttf:enable='between(t,5,15)' [out]" -c:v libx264 -t 20 output.mp4`
+- overly video by filter **split, scale, and overlay**.
+  > `ffmpeg -i desktop.mp4 -vf "split [v0][v1]; [v1]scale=200:200[scaled]; [v0][scaled]overlay=x=200:y=200" -c:v libx264 -t 30 output.mp4`    
 - transcode video with hardware encoder and decoder.
   > `ffmpeg.exe -hwaccel cuvid -c:v h264_cuvid -ss 0:2:00 -i test.mp4 -t 0:5:0 -c:v hevc_nvenc -preset slow output.mkv`
 - unicast windows destop
