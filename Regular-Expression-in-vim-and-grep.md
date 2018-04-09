@@ -11,7 +11,10 @@
   > `:set expandtab`
 - control space number. **all the new tab characters entered will be changed to spaces.But not affect the existing tab characters.**
   > `:set tabstop=4`
-
+- save regular expression search result into external file.
+  > `:g/href="\v([a-z_/]+)"/.w >> outfile`
+    - `.w` only save matched lines to outfile, requiring outfile exist.
+    - `.w!` create outfile if it does not exist.
 ### grep Example
 - grep's regular expression has no meta character **'\s'**.
 - suppress file path on output.
