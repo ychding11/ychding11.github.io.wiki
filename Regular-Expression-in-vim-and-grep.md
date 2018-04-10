@@ -30,6 +30,8 @@
     - _**How does tcsh interpret this command?**_
 - commands to list duplicate lines and their occurrences.
   > `cat temp.txt | sort | uniq -c`
+- clear a file contents in tcsh.
+  > `:>filename`
 
 ### character range
 
