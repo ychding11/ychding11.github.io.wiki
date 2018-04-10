@@ -1,6 +1,8 @@
 ## Vim
 ### vim Example
 - `:edit`, reload opened file after external application changes it.
+- calculate matched item number.
+  > `:%s///n`
 - close split window, only keep current one.
   > `:only` 
 - close all split windows.
