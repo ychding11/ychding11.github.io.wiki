@@ -1,6 +1,8 @@
 waiting for update.
 - relationship between **memory barrier instruction** and **branch instruction**  ?
 
+- [Introduction to barrier algorithms](https://6xq.net/barrier-intro/)
+
 ## Course & Programming Guide
 - [cis565-fall-2014@University of Pennsylvania](http://cis565-fall-2014.github.io/index.html)
 - [Parallel Computer Architecture and Programming@CMU](http://15418.courses.cs.cmu.edu/spring2016/home)
