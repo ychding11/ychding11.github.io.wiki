@@ -8,6 +8,9 @@ waiting for update.
   >  - In order to increase the effective hardware resource utilization without requiring hardware
 modifications, multiple SI can be executed. Software termed a Virtualization Intermediary (VI) is
 interposed between the hardware and the SI. 
+  >  - The actual hardware resources available to each SI can vary based on workload or
+customer-specific policies.  I/O intensive workloads can suffer significant performance degradation.Each I/O operation must be intercepted and processed by the VI adding significant platform resource
+overhead. 
 
 - [HBM@youtube](https://www.youtube.com/results?search_query=HBM+dram&pbjreload=10)
 
