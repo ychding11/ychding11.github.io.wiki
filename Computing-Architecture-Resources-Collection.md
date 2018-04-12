@@ -4,14 +4,20 @@ waiting for update.
 - [Introduction to barrier algorithms](https://6xq.net/barrier-intro/)
 
 ## GPU Virtualization
-- [SINGLE ROOT I/O VIRTUALIZATION AND SHARING SPECIFICATION, REV. 1](http://composter.com.ua/documents/sr-iov1_1_20Jan10_cb.pdf)
+- Why Virtualization
   >  - In order to increase the effective hardware resource utilization without requiring hardware
 modifications, multiple SI can be executed. Software termed a Virtualization Intermediary (VI) is
 interposed between the hardware and the SI. 
   >  - The actual hardware resources available to each SI can vary based on workload or
 customer-specific policies.  I/O intensive workloads can suffer significant performance degradation.Each I/O operation must be intercepted and processed by the VI adding significant platform resource
 overhead. 
+- To reduce platform resource overhead, PCI-SIG® developed the SR-IOV technology.The benefits of SR-IOV technology are:        
+  > - The ability to eliminate VI involvement in main data movement actions(DMA, Memory space access, interrupt processing). Elimination of VI interception and processing of each I/O operation can provide significant application and platform performance improvements. 
+  > - Standardized method to control SR-IOV resource configuration and management through Single Root PCI Manager
+  > - The ability to integrate SR-IOV with other I/O virtualization technologies such as Address Translation Services (ATS), Address Translation and Protection Table (ATPT) technologies, and interrupt remapping technologies to create a robust, complete I/O virtualization solutions. 
 
+### Reference 
+- [SINGLE ROOT I/O VIRTUALIZATION AND SHARING SPECIFICATION, REV. 1](http://composter.com.ua/documents/sr-iov1_1_20Jan10_cb.pdf)
 - [HBM@youtube](https://www.youtube.com/results?search_query=HBM+dram&pbjreload=10)
 
 ## Course & Programming Guide
