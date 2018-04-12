@@ -3,6 +3,9 @@ waiting for update.
 
 - [Introduction to barrier algorithms](https://6xq.net/barrier-intro/)
 
+## GPU Virtualization
+- [SINGLE ROOT I/O VIRTUALIZATION AND SHARING SPECIFICATION, REV. 1](http://composter.com.ua/documents/sr-iov1_1_20Jan10_cb.pdf)
+
 ## Course & Programming Guide
 - [cis565-fall-2014@University of Pennsylvania](http://cis565-fall-2014.github.io/index.html)
 - [Parallel Computer Architecture and Programming@CMU](http://15418.courses.cs.cmu.edu/spring2016/home)
