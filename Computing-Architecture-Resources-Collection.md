@@ -5,6 +5,10 @@ waiting for update.
 
 ## GPU Virtualization
 - [SINGLE ROOT I/O VIRTUALIZATION AND SHARING SPECIFICATION, REV. 1](http://composter.com.ua/documents/sr-iov1_1_20Jan10_cb.pdf)
+  > In order to increase the effective hardware resource utilization without requiring hardware
+modifications, multiple SI can be executed. Software termed a Virtualization Intermediary (VI) is
+interposed between the hardware and the SI. 
+
 - [HBM@youtube](https://www.youtube.com/results?search_query=HBM+dram&pbjreload=10)
 
 ## Course & Programming Guide
