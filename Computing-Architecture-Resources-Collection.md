@@ -27,6 +27,18 @@ overhead.
   > - BAR2 - RM managed (instance) memory   
   > - BAR3 - VBIOS IOBAR   
 
+- The "System Page Size" field defines the page size used to map the VF’s PCIe memory addresses. PF’s IOV Capabilities must be enabled. 
+- The value chosen for the "System Page Size" must be one of the "Supported PageSizes" in the SR-IOV extended capability.
+- The behavior of VF BARs is the same as the normal PCI Memory Space BARs, except that a VF BAR describes the aperture for each VF, whereas a PCI BAR describes the aperture for a single Function.
+---
+- A Conventional Reset to a Device shall cause all Functions(both PFs and VFs) to be reset to their original, power-on state. Conventional Reset clears VF Enable in the PF. Thus, VFs no longer exist after a Conventional Reset. 
+- VFs must support Function Level Reset (FLR). Software may use FLR to reset a VF. FLR to a VF affects a VF’s state but does not affect its existence in PCI Configuration Space or PCI Bus address space. The VFs BARn and MSE in the PF’s SR-IOV extended capability are unaffected by FLRs issued to the VF.
+- PFs must support FLR. FLR to a PF resets the PF state as well as the SR-IOV extended capability including VF Enable
+which means that VFs no longer exist. 
+
+- VF MSE(Memory Space Enable) and VF Enable
+ 
+
 ### Reference 
 - [SINGLE ROOT I/O VIRTUALIZATION AND SHARING SPECIFICATION, REV. 1](http://composter.com.ua/documents/sr-iov1_1_20Jan10_cb.pdf)
 - [HBM@youtube](https://www.youtube.com/results?search_query=HBM+dram&pbjreload=10)
