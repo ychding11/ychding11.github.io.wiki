@@ -21,9 +21,11 @@ overhead.
   > - Alternative Routing Identifier (ARI) can support up to 256 Function.
   > - Each PCIe Function has a set of unique physical resources including a separate configuration space and BAR.  
   > - Each PCIe Function can be assigned to each SI.
-- Name
-system physical (vidmem)
-guest physical (sysmem)
+- GPU Convention for PCIe BAR.
+  > - BAR0 - registers    
+  > - BAR1 - Frame buffer memory for RM clients   
+  > - BAR2 - RM managed (instance) memory   
+  > - BAR3 - VBIOS IOBAR   
 
 ### Reference 
 - [SINGLE ROOT I/O VIRTUALIZATION AND SHARING SPECIFICATION, REV. 1](http://composter.com.ua/documents/sr-iov1_1_20Jan10_cb.pdf)
