@@ -37,10 +37,17 @@ overhead.
 which means that VFs no longer exist. 
 
 - VF MSE(Memory Space Enable) and VF Enable
+- PCI Express Type 0 Configuration Space Header
+- PCI Express Capability Structure,PFs and VFs are required to implement this capability
+- Single Root I/O Virtualization Extended Capabilities,VF BAR0, VF BAR1, … VF BAR5(3.3.14)
+- Table 3-21 SR-IOV Usage of PCI Standard Capabilities 
+- Table 3-22 SR-IOV Usage of PCI Express Extended Capabilities  
  
 
 ### Reference 
 - [SINGLE ROOT I/O VIRTUALIZATION AND SHARING SPECIFICATION, REV. 1](http://composter.com.ua/documents/sr-iov1_1_20Jan10_cb.pdf)
+- [Address Translation Services Revision 1.1](http://composter.com.ua/documents/ats_r1.1_26Jan09.pdf)
+- [IOMMU Spec](https://support.amd.com/TechDocs/48882_IOMMU.pdf)
 - [HBM@youtube](https://www.youtube.com/results?search_query=HBM+dram&pbjreload=10)
 
 ## Course & Programming Guide
