@@ -42,7 +42,9 @@ which means that VFs no longer exist.
 - Single Root I/O Virtualization Extended Capabilities,VF BAR0, VF BAR1, … VF BAR5(3.3.14)
 - Table 3-21 SR-IOV Usage of PCI Standard Capabilities 
 - Table 3-22 SR-IOV Usage of PCI Express Extended Capabilities  
- 
+
+---
+- difference between Hub MMU and GPC MMU? 
 
 ### Reference 
 - [SINGLE ROOT I/O VIRTUALIZATION AND SHARING SPECIFICATION, REV. 1](http://composter.com.ua/documents/sr-iov1_1_20Jan10_cb.pdf)
