@@ -1,4 +1,8 @@
 ## ffmpeg stream
+- ffmpeg decoder's **QP**:
+  > QP = quantization parameter.     
+  > Lower number = less rounding off = higher quality.     
+  > Every block has its own QP, and ffmpeg's video decoders export this information along with the decoded video so filters can refer to it.
 - unicast a video file, by [stream copy](http://ffmpeg.org/ffmpeg.html#Stream-copy).
   > `ffmpeg -re -i input_file.mp4 -c copy -f mpegts udp://192.168.2.10:6666?pkt_size=188?buffer_size=65535`    
   > `ffmpeg.exe -ss 0:2:00 -i VEC093C.mp4 -t 0:5:0  -f mpegts udp://192.168.1.15:6666?pkt_size=188?buffer_size=65535 -re`
