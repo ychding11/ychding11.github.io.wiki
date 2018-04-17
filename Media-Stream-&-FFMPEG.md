@@ -38,6 +38,7 @@
         1. visible playback stalling
 
 ## Notes
+- Transcoding from one lossy codec to another lossy codec will never increase quality.
 - ffmpeg post processing
   > Post-processing filters are applied after decoding a low-quality video, usually to make _**blocking and ringing artifacts**_ less visually annoying. They operate by blurring the video in a way that reduces blocking and ringing with as little impact as possible on the sharpness of the image. It is always a tradeoff.
 - H.264 codec
