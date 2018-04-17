@@ -1,4 +1,5 @@
 ## ffmpeg stream
+- [ffmpeg delogo and removelogo filter](https://lists.ffmpeg.org/pipermail/ffmpeg-user/2013-April/014841.html)
 - ffmpeg decoder's **QP**:
   > QP = quantization parameter.     
   > Lower number = less rounding off = higher quality.     
