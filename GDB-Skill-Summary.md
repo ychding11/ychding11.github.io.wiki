@@ -3,6 +3,7 @@
   >  - ctaId=0.*PC=.*taskID: 0x001.*SETLMEMBASE 
   >  - smv2mpc_warp_status_done:.*warpgid=0x06000013
   >  - setWarpLocalBaseCompute:.*warpID=0x20.*basePtr=0x[0-9a-f]\+
+  >  - cta:(0x[0-9a-f]\\+, 0x[0-9a-f]\\+, 0x[0-9a-f]\\+)
 
 ## GDB commands
 - save the output of gdb commands to a file.
