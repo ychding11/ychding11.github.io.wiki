@@ -46,7 +46,10 @@ which means that VFs no longer exist.
 ---
 - difference between Hub MMU and GPC MMU? 
 
-### Reference 
+### PCIe
+- [Writing a Linux PCI Device Driver with a QEMU Virtual Device](http://nairobi-embedded.org/linux_pci_device_driver.html)
+
+### Spec 
 - [SINGLE ROOT I/O VIRTUALIZATION AND SHARING SPECIFICATION, REV. 1](http://composter.com.ua/documents/sr-iov1_1_20Jan10_cb.pdf)
 - [Address Translation Services Revision 1.1](http://composter.com.ua/documents/ats_r1.1_26Jan09.pdf)
 - [IOMMU Spec](https://support.amd.com/TechDocs/48882_IOMMU.pdf)
