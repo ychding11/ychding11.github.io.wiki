@@ -1,4 +1,7 @@
 ## ffmpeg stream
+- speedup a video    
+  `ffmpeg -i input.mkv -filter:v "setpts=0.25*PTS" output.mkv`
+  > The filter works by changing the presentation timestamp (PTS) of each video frame. For example, if there are two succesive frames shown at timestamps 1 and 2, and you want to speed up the video, those timestamps need to become 0.5 and 1, respectively. Thus, we have to multiply them by 0.5.
 - [ffmpeg delogo and removelogo filter](https://lists.ffmpeg.org/pipermail/ffmpeg-user/2013-April/014841.html)
 - ffmpeg decoder's **QP**:
   > QP = quantization parameter.     
