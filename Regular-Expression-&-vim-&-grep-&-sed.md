@@ -1,3 +1,6 @@
+## sed
+-  `sed -n '11,118{/gv100_qmd_3_/{p}} filepath`
+
 ## Vim
 ### vim Example
 - regexp error: 
@@ -20,12 +23,6 @@
   > `:g/href="\v([a-z_/]+)"/.w >> outfile`
     - `.w` only save matched lines to outfile, requiring outfile exist.
     - `.w!` create outfile if it does not exist.
-### grep Example
-- grep's regular expression has no meta character **'\s'**.
-- suppress file path on output.
-  > `grep -h`
-- only output matched.
-  > `grep -o`
 
 ### other Example
 - shell command to construct a string like function **prinf()** in c stdlib. 
@@ -99,9 +96,13 @@ We can group parts of the pattern expression enclosing them with **"\("** and **
 - [vim doc](http://vimdoc.sourceforge.net/htmldoc/pattern.html)
 - [vim converting tabs to spaces](http://vim.wikia.com/wiki/Converting_tabs_to_spaces)
 
-***
-
 ## grep
+### grep Example
+- grep's regular expression has no meta character **'\s'**.
+- suppress file path on output.
+  > `grep -h`
+- only output matched.
+  > `grep -o`
 
 ### quantifier
 
