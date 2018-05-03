@@ -8,7 +8,8 @@
 - [sed manual](https://www.gnu.org/software/sed/manual/sed.html)
 
 ## Vim
-### vim Example
+- vim **not** match: 
+  > - `:v/pattern/p` 
 - regexp error: 
   > - `warp:0x[0-9]\+*SETLMEMBASE`    
   >   - E871: (NFA regexp) Can't have a multi follow a multi !
