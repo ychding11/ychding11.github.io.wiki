@@ -10,8 +10,8 @@
 ## Vim
 ### vim Example
 - regexp error: 
-  > `warp:0x[0-9]\+*SETLMEMBASE`    
-  > E871: (NFA regexp) Can't have a multi follow a multi !
+  > - `warp:0x[0-9]\+*SETLMEMBASE`    
+  >   - E871: (NFA regexp) Can't have a multi follow a multi !
 - `:edit`, reload opened file after external application changes it.
 - calculate matched item number.
   > `:%s///n`
