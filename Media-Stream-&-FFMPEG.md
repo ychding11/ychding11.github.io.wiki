@@ -1,22 +1,31 @@
-## ffmpeg stream
-- speedup a video    
-  - `ffmpeg -i input.mkv -filter:v "setpts=0.25*PTS" output.mkv`
-  >  - The filter works by changing the presentation timestamp (PTS) of each video frame.
-  >  - For example, if there are two succesive frames shown at timestamps 1 and 2, and you want to speed up the video, those timestamps need to become 0.5 and 1, respectively. 
-
-- [ffmpeg delogo and removelogo filter](https://lists.ffmpeg.org/pipermail/ffmpeg-user/2013-April/014841.html)
-
-- ffmpeg decoder's **QP**:
-  > - QP = quantization parameter.     
-  > - Lower number = less rounding off = higher quality.     
-  > - Every block has its own QP, and ffmpeg's video decoders export this information along with the decoded video so filters can refer to it.
-
+## ffmpeg stream on network
 - unicast a video file, by [stream copy](http://ffmpeg.org/ffmpeg.html#Stream-copy).
   > - `ffmpeg -re -i input_file.mp4 -c copy -f mpegts udp://192.168.2.10:6666?pkt_size=188?buffer_size=65535`    
   > - `ffmpeg.exe -ss 0:2:00 -i VEC093C.mp4 -t 0:5:0 -f mpegts udp://192.168.1.15:6666?pkt_size=188?buffer_size=65535 -re`
   - The commands have the following problems:
     - playback by ffplay, video quality is low.
     - cannot random play.
+- unicast windows destop
+    - unicast window destop with UScreenCapture,
+      > `ffmpeg -f dshow  -i video="UScreenCapture"  -r 15 -vcodec mpeg4 -q 12 -f mpegts udp://192.168.1.7:6666?pkt_size=188?buffer_size=65535`
+    - unicast window destop with gdigrab, 
+      > `ffmpeg -f gdigrab -i desktop -r 15 -vcodec mpeg4 -q 12 -f mpegts udp://192.168.1.7:6666?pkt_size=188?buffer_size=65535`
+    - testing with **ffplay**, I found the following:
+        1. Both "UScreenCapture" and "gdigrab" have a big latency, about 5 sends.
+        1. "UScreenCapture" is much fuzzier than "gdigrab".
+        1. "UScreenCapture" has bad quality, lots of artifacts.
+        1. visible playback stalling
+
+## ffmpeg local 
+- [ffmpeg delogo and removelogo filter](https://lists.ffmpeg.org/pipermail/ffmpeg-user/2013-April/014841.html)
+- speedup a video    
+  - `ffmpeg -i input.mkv -filter:v "setpts=0.25*PTS" output.mkv`
+  >  - The filter works by changing the presentation timestamp (PTS) of each video frame.
+  >  - For example, if there are two succesive frames shown at timestamps 1 and 2, and you want to speed up the video, those timestamps need to become 0.5 and 1, respectively. 
+- ffmpeg decoder's **QP**:
+  > - QP = quantization parameter.     
+  > - Lower number = less rounding off = higher quality.     
+  > - Every block has its own QP, and ffmpeg's video decoders export this information along with the decoded video so filters can refer to it.
 
 - slice a video.
   - `ffmpeg -ss 03:15:00 -i input.mp4 -t 00:48:00 -vcodec copy -acodec copy output.mp4`    
@@ -37,16 +46,6 @@
    
 - transcode video with hardware encoder and decoder.
   > `ffmpeg.exe -hwaccel cuvid -c:v h264_cuvid -ss 0:2:00 -i test.mp4 -t 0:5:0 -c:v hevc_nvenc -preset slow output.mkv`
-- unicast windows destop
-    - unicast window destop with UScreenCapture,
-      > `ffmpeg -f dshow  -i video="UScreenCapture"  -r 15 -vcodec mpeg4 -q 12 -f mpegts udp://192.168.1.7:6666?pkt_size=188?buffer_size=65535`
-    - unicast window destop with gdigrab, 
-      > `ffmpeg -f gdigrab -i desktop -r 15 -vcodec mpeg4 -q 12 -f mpegts udp://192.168.1.7:6666?pkt_size=188?buffer_size=65535`
-    - testing with **ffplay**, I found the following:
-        1. Both "UScreenCapture" and "gdigrab" have a big latency, about 5 sends.
-        1. "UScreenCapture" is much fuzzier than "gdigrab".
-        1. "UScreenCapture" has bad quality, lots of artifacts.
-        1. visible playback stalling
 
 ## Notes on Video Codec
 - Transcoding from one lossy codec to another lossy codec will never increase quality.
