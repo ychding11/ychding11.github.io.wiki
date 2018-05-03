@@ -1,23 +1,28 @@
 ## ffmpeg stream
 - speedup a video    
-  `ffmpeg -i input.mkv -filter:v "setpts=0.25*PTS" output.mkv`
-  > The filter works by changing the presentation timestamp (PTS) of each video frame. For example, if there are two succesive frames shown at timestamps 1 and 2, and you want to speed up the video, those timestamps need to become 0.5 and 1, respectively. Thus, we have to multiply them by 0.5.
+  - `ffmpeg -i input.mkv -filter:v "setpts=0.25*PTS" output.mkv`
+  >  - The filter works by changing the presentation timestamp (PTS) of each video frame.
+  >  - For example, if there are two succesive frames shown at timestamps 1 and 2, and you want to speed up the video, those timestamps need to become 0.5 and 1, respectively. 
+
 - [ffmpeg delogo and removelogo filter](https://lists.ffmpeg.org/pipermail/ffmpeg-user/2013-April/014841.html)
+
 - ffmpeg decoder's **QP**:
-  > QP = quantization parameter.     
-  > Lower number = less rounding off = higher quality.     
-  > Every block has its own QP, and ffmpeg's video decoders export this information along with the decoded video so filters can refer to it.
+  > - QP = quantization parameter.     
+  > - Lower number = less rounding off = higher quality.     
+  > - Every block has its own QP, and ffmpeg's video decoders export this information along with the decoded video so filters can refer to it.
+
 - unicast a video file, by [stream copy](http://ffmpeg.org/ffmpeg.html#Stream-copy).
-  > `ffmpeg -re -i input_file.mp4 -c copy -f mpegts udp://192.168.2.10:6666?pkt_size=188?buffer_size=65535`    
-  > `ffmpeg.exe -ss 0:2:00 -i VEC093C.mp4 -t 0:5:0  -f mpegts udp://192.168.1.15:6666?pkt_size=188?buffer_size=65535 -re`
-  
-  They have the following problems:
+  > - `ffmpeg -re -i input_file.mp4 -c copy -f mpegts udp://192.168.2.10:6666?pkt_size=188?buffer_size=65535`    
+  > - `ffmpeg.exe -ss 0:2:00 -i VEC093C.mp4 -t 0:5:0 -f mpegts udp://192.168.1.15:6666?pkt_size=188?buffer_size=65535 -re`
+  - The commands have the following problems:
     - playback by ffplay, video quality is low.
     - cannot random play.
+
 - slice a video.
-  > `ffmpeg -ss 03:15:00 -i input.mp4 -t 00:48:00 -vcodec copy -acodec copy output.mp4`    
-  >  The single output from the filter graph will be added to the output file automatically.    
+  - `ffmpeg -ss 03:15:00 -i input.mp4 -t 00:48:00 -vcodec copy -acodec copy output.mp4`    
+  >  - The single output from the filter graph will be added to the output file automatically.    
      see [ffmpeg document](http://www.ffmpeg.org/ffmpeg.html) for details about `-filter_complex` option of ffmpeg.
+
 - overlay an image over video
   > `ffmpeg.exe -i output.mp4  -i mytest.png -filter_complex 'overlay' overlay-output.mp4`
 - overly video by filter **split, scale, and overlay**.
