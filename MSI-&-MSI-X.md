@@ -24,4 +24,5 @@ as many vectors for MSI as it could for MSI-X.
 
 ## Reference
 - [MSI-HOWTO.txt in Linux Kernel](https://elixir.bootlin.com/linux/v4.7/source/Documentation/PCI/MSI-HOWTO.txt)
+- [Presentation of basic concepts and evolution from PCI through PCI-X® to PCI Express®](http://www.cs.uml.edu/~bill/cs520/slides_15A_PCI_Express.pdf)
 - [MSI & MSI-X Implementation on sun SPARC](http://community.qnx.com/sf/sfmain/do/downloadAttachment/projects.community/discussion.community.topc21944/post93964;jsessionid=C7505E29A4E991B7F42ED649A13F90FC?id=atch11922)
