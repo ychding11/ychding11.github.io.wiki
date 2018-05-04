@@ -19,10 +19,25 @@ as many vectors for MSI as it could for MSI-X.
   > - With MSIs, a device can support more interrupts, allowing each interrupt to be specialised to a different purpose.  
 
 ## Format
+- To **request service**
+  - An MSI function writes the contents of the Message Data register to the address specified by the contents of the Message Address register.
+  - A read of the address specified by the contents of the Message Address register produces undefined results.
+- disable or defer message sending <sup>9/23,msi-x_ecn</sup>
+  - The **Mask Bits and Pending Bits** registers enable software to disable or defer message sending on a **per-vector** basis
+
+### MSI-X capability structure <sup>10/23,msi-x_ecn</sup>
+- MSI capability structure directly contains all of the control/status information for the function's vectors, 
+- MSI-X capability structure points to an **MSI-X Table** structure and a **MSI-X Pending Bit Array (PBA)** structure, each residing in Memory Space.
+- To request service using **a given MSI-X Table entry** <sup>11/23,msi-x_ecn</sup>
+  > - a function performs a DWORD memory write transaction using the contents of the Message Data field entry for data, the contents of the Message Address field for address. 
+  > - A memory read transaction from the address targeted by the MSI-X message produces undefined results.
+
+### Questions
 - In a MSI write request, what's the actual meaning of "Message Address" & "Message Data"?
 - What's the actual meaning of "MSI-X Table" & "MSI-X PBA Table"?
 
 ## Reference
+- [msi-x_ecn SPEC](https://pcisig.com/sites/default/files/specification_documents/msi-x_ecn.pdf)
 - [MSI-HOWTO.txt in Linux Kernel](https://elixir.bootlin.com/linux/v4.7/source/Documentation/PCI/MSI-HOWTO.txt)
 - [Presentation of basic concepts and evolution from PCI through PCI-X® to PCI Express®](http://www.cs.uml.edu/~bill/cs520/slides_15A_PCI_Express.pdf)
 - [MSI & MSI-X Implementation on sun SPARC](http://community.qnx.com/sf/sfmain/do/downloadAttachment/projects.community/discussion.community.topc21944/post93964;jsessionid=C7505E29A4E991B7F42ED649A13F90FC?id=atch11922)
