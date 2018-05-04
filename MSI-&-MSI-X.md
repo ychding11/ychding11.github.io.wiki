@@ -18,3 +18,6 @@ as many vectors for MSI as it could for MSI-X.
 - PCI devices can only support a single pin-based interrupt per function. Often drivers have to query the device to find out what event has occurred, slowing down interrupt handling for the common case.  
   > - With MSIs, a device can support more interrupts, allowing each interrupt to be specialised to a different purpose.  
 
+
+## Reference
+- [MSI-HOWTO.txt in Linux Kernel](https://elixir.bootlin.com/linux/v4.7/source/Documentation/PCI/MSI-HOWTO.txt)
