@@ -1,0 +1,20 @@
+
+- Devices may support both MSI and MSI-X, but only one can be enabled at a time.
+- PCI devices are initialised to use pin-based interrupts. The device driver has to set up the device to use MSI or MSI-X. 
+- To support MSI or MSI-X, the kernel must be built with the CONFIG_PCI_MSI option enabled.
+- an MSI is delivered via a vector that is different from the vector of a pin-based interrupt.
+
+## MSI-X vs MSI
+- MSI-X supports any number of interrupts between 1 and 2048. In contrast, MSI is restricted to a maximum of 32 interrupts (and must be a power of two).  
+- In addition, the MSI interrupt vectors must be allocated consecutively, so the system might not be able to allocate
+as many vectors for MSI as it could for MSI-X. 
+- On some platforms, MSI interrupts must all be targeted at the same set of CPUs whereas MSI-X interrupts can all be targeted at different CPUs.
+
+## Why **MSI** is good
+- Pin-based PCI interrupts are often shared amongst several devices. It leads to reduced performance. 
+  > - MSIs are never shared, so this problem cannot arise.
+- When a device writes data to memory, then raises a pin-based interrupt, it is possible that the interrupt may arrive before all the data has arrived in memory. So the interrupt handler must read a register on the device to confirm.
+  > - Using MSIs avoids this problem as the interrupt-generating write cannot pass the data writes, so by the time the interrupt is raised, the driver knows that all the data has arrived in memory.
+- PCI devices can only support a single pin-based interrupt per function. Often drivers have to query the device to find out what event has occurred, slowing down interrupt handling for the common case.  
+  > - With MSIs, a device can support more interrupts, allowing each interrupt to be specialised to a different purpose.  
+
