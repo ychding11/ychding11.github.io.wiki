@@ -17,6 +17,14 @@
         1. visible playback stalling
 
 ## ffmpeg local 
+- set display aspect ratio
+  - `ffplay -vf "setdar=16:9" input.mp4`
+  > - This is done by changing the specified Sample(Pixel) Aspect Ratio
+  >   - `DAR = HORIZONTAL_RESOLUTION / VERTICAL_RESOLUTION * SAR`
+  > - **setdar** filter **does not** modify the pixel dimensions of the video frame
+  - [Pixel aspect ratio @wikipedia](https://en.wikipedia.org/wiki/Pixel_aspect_ratio) has a background introduction.
+  - **Not all** pixels are **square pixels**.
+
 - [ffmpeg delogo and removelogo filter](https://lists.ffmpeg.org/pipermail/ffmpeg-user/2013-April/014841.html)
 - speedup a video    
   - `ffmpeg -i input.mkv -filter:v "setpts=0.25*PTS" output.mkv`
