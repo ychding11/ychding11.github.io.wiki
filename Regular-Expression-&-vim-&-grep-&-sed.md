@@ -1,5 +1,5 @@
 ## sed
--  `sed -n '11,118{/gv100_qmd_3_/{p}} filepath`
+-  `sed -n '11,118{/gv100_qmd_3_/{=;p}} filepath`
    > - `=` print line number of matched lines.
    > - `p` print matched lines.
    > - `-n` By default, sed prints out the pattern space at the end of each cycle through the script (see How sed works). These options disable this automatic printing, and sed only produces output when explicitly told to via the `p` command.
