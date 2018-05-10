@@ -1,0 +1,4 @@
+- The IOMMU allows each I/O device in the system to be assigned to a specific domain and a distinct set of I/O page tables. 
+- When an I/O device attempts to read or write system memory
+  - the IOMMU intercepts the access, determines the domain to which the device has been assigned
+  - uses the TLB entries associated with that domain or the I/O page tables associated with that I/O device to determine whether the access is to be permitted.
