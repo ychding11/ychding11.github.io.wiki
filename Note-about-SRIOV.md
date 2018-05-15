@@ -1,22 +1,36 @@
-waiting for update.
+## memory barrier 
 - relationship between **memory barrier instruction** and **branch instruction**  ?
-
 - [Introduction to barrier algorithms](https://6xq.net/barrier-intro/)
 
-## GPU Virtualization
-- Why Virtualization
-  >  - In order to increase the effective hardware resource utilization without requiring hardware
-modifications, multiple SI can be executed. Software termed a Virtualization Intermediary (VI) is
-interposed between the hardware and the SI. 
-  >  - The actual hardware resources available to each SI can vary based on workload or
-customer-specific policies.  I/O intensive workloads can suffer significant performance degradation.Each I/O operation must be intercepted and processed by the VI adding significant platform resource
-overhead. 
-- To reduce platform resource overhead, PCI-SIG® developed the SR-IOV technology.The benefits of SR-IOV technology are:        
-  > - The ability to eliminate VI involvement in main data movement actions(DMA, Memory space access, interrupt processing). Elimination of VI interception and processing of each I/O operation can provide significant application and platform performance improvements. 
-  > - Standardized method to control SR-IOV resource configuration and management through Single Root PCI Manager
-  > - The ability to integrate SR-IOV with other I/O virtualization technologies such as Address Translation Services (ATS), Address Translation and Protection Table (ATPT) technologies, and interrupt remapping technologies to create a robust, complete I/O virtualization solutions. 
-  > - NVIDIA vGPU cannot currently be used in any meaningful way with IOMMU because the GPU hardware only supports a single PCIe routing ID.Implementing SR-IOV allows the GPU to support multiple Routing IDs, each associated with a virtual function on the GPU. DMA requests targeting different VM memory spaces are tagged with different Routing IDs which have a 1:1 correspondence with each VM, and therefore can be handled as separate translation domains by the IOMMU.     Beyond the primary security benefit of implementing SR-IOV, the technology also provides a standardized mechanism for hypervisors to enumerate and present PCIe functions for direct use by Virtual Machines. In the current NVIDIA vGPU implementation, this is achieved by bespoke software mechanisms that are specific to NVIDIA and the hypervisor. Using SR-IOV provides an opportunity to simplify the implementation and will assist in having vGPU adopted in Microsoft's Hyper-V implementation. Hyper-V supports SR-IOV devices today but does not support vGPU. 
+## Concepts of  Virtualization
+- In order to increase the effective hardware resource utilization without requiring hardware modifications.
+  - multiple SI(System Image) can be executed. 
+  - Software termed a Virtualization Intermediary (VI) is interposed between the hardware and the SI. 
+- The actual hardware resources available to each SI can vary based on workload or customer-specific policies. 
+
+### Issue in Virtualization
+- I/O intensive workloads can suffer significant performance degradation.
+  - Each I/O operation must be intercepted and processed by the VI adding significant platform resource overhead. 
+### SR-IOV Target
+- To reduce platform resource overhead, PCI-SIG® developed the SR-IOV technology.
+- The benefits of SR-IOV technology are:        
+  - The ability to eliminate VI involvement in main data movement actions(DMA, Memory space access, interrupt processing). 
+  - Elimination of VI interception and processing of each I/O operation can provide significant application and platform performance improvements. 
+  - Standardized method to control SR-IOV resource configuration and management through Single Root PCI Manager
+  - The ability to **integrate** SR-IOV with other I/O virtualization technologies such as Address Translation Services (ATS), Address Translation and Protection Table (ATPT) technologies, and interrupt remapping technologies to create a robust, complete I/O virtualization solutions. 
+
+### NVIDIA vGPU
+- NVIDIA vGPU cannot currently be used in any meaningful way with IOMMU because
+  - the GPU hardware only supports a single PCIe routing ID.
+- Implementing SR-IOV allows the GPU to support multiple Routing IDs, each associated with a virtual function on the GPU. 
+  - DMA requests targeting different VM memory spaces are tagged with different Routing IDs which have a 1:1 correspondence with each VM
+  - therefore can be handled as separate translation domains by the IOMMU.     
+- Beyond the primary security benefit of implementing SR-IOV
+  - the technology also provides a standardized mechanism for hypervisors to enumerate and present PCIe functions for direct use by Virtual Machines. 
+- In the current NVIDIA vGPU implementation, this is achieved by bespoke software mechanisms that are specific to NVIDIA and the hypervisor. 
+- Using SR-IOV provides an opportunity to simplify the implementation and will assist in having vGPU adopted in Microsoft's Hyper-V implementation. Hyper-V supports SR-IOV devices today but does not support vGPU. 
 - PCIe Multi-Function Device
+
   > - PCI enumeration process acquires a Bus No.
   > - Alternative Routing Identifier (ARI) can support up to 256 Function.
   > - Each PCIe Function has a set of unique physical resources including a separate configuration space and BAR.  
