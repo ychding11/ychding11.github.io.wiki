@@ -23,3 +23,5 @@
   - 4-KByte in size and contains 256 root-entries.
   - The present field indicates the root-entry is present and the context-table pointer (CTP) field is initialized.
   - The context-table pointer references the context-table for devices on the bus identified by the root-entry.
+
+- [vt-directed-io-spec.pdf](http://composter.com.ua/documents/vt-directed-io-spec.pdf)
