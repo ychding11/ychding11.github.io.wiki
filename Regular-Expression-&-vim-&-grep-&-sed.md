@@ -1,4 +1,8 @@
 ## sed
+### questions
+1. How to instruct `sed` only output matched patterns not matched lines ?
+
+### example usage
 -  `sed -n '11,118{/gv100_qmd_3_/{=;p}}' filepath`
    > - `=` print line number of matched lines.
    > - `p` print matched lines.
@@ -104,6 +108,9 @@ We can group parts of the pattern expression enclosing them with **"\("** and **
 - [vim converting tabs to spaces](http://vim.wikia.com/wiki/Converting_tabs_to_spaces)
 
 ## grep
+### Questions
+1. Does `grep` support *range search* specified by line number like `sed` ?
+
 ### grep Example
 - grep's regular expression has no meta character **'\s'**.
 - suppress file path on output.
