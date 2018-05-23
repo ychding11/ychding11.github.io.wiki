@@ -30,3 +30,5 @@
 
 - Also in 2012, Intel announced a similar technology for interrupt and APIC virtualization. In 2012, AMD announced their Advanced Virtual Interrupt Controller (AVIC).
 - 
+
+- [vm migration](http://www.sersc.org/journals/IJGDC/vol8_no5/33.pdf)
