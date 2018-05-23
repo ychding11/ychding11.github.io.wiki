@@ -1,0 +1,7 @@
+- PCI Express Configuration model supports two Configuration Space access mechanisms
+  - PCI-compatible Configuration Access Mechanism
+  - PCI Express Enhanced Configuration Access Mechanism
+- PCI Express defines a Capability structure in PCI 3.0 compatible Configuration Space.
+  - This structure allows identification of a PCI Express device Function and indicates support for new PCI Express features.
+  - The PCI Express Capability structure is required for PCI Express device Functions.
+  - the PCI Express Capability structure is used to provide access to PCI Express specific Control/Status registers and related Power Management enhancements.
