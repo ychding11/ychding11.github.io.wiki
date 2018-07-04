@@ -1,3 +1,10 @@
+## git
+- git check configure info:  `git config --local --list`
+- git modify configure info: `git config --local -e`
+- git list all branches, local and remote: `git branch -a`
+- git list all local branches: `git branch --list`
+
+
 ## graphviz
 - [gravizo](http://www.gravizo.com/)
 - [graphviz](https://www.graphviz.org/)
