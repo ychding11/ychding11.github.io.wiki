@@ -1,8 +1,15 @@
 ## git
-- git check configure info:  `git config --local --list`
-- git modify configure info: `git config --local -e`
-- git list all branches, local and remote: `git branch -a`
-- git list all local branches: `git branch --list`
+- git check configure info:  
+  - `git config --local --list`
+- git modify configure info: 
+  - `git config --local -e`
+- git list all branches, local and remote: 
+  - `git branch -a`
+- git list all local branches: 
+  - `git branch --list`
+- git **update remote refs** to check local repo status:
+  - `git remote -v update`
+  - `git status`
 
 
 ## graphviz
