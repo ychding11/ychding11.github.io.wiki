@@ -13,6 +13,8 @@
 - git check the common ancestor of two branches:
   - `git merge-base develop origin/develop`
   -  `git merge-base @ @{u}`
+- git remove **tracked and untracked** modification:
+  - `git stash -u`, --include-untracked
 
 ## graphviz
 - [gravizo](http://www.gravizo.com/)
