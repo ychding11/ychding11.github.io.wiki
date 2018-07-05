@@ -10,7 +10,9 @@
 - git **update remote refs** to check local repo status:
   - `git remote -v update`
   - `git status`
-
+- git check the common ancestor of two branches:
+  - `git merge-base develop origin/develop`
+  -  `git merge-base @ @{u}`
 
 ## graphviz
 - [gravizo](http://www.gravizo.com/)
