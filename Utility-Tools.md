@@ -15,6 +15,8 @@
   -  `git merge-base @ @{u}`
 - git remove **tracked and untracked** modification:
   - `git stash -u`, --include-untracked
+- git check local tracked upstream branch:
+  - `git rev-parse --abbrev-ref --symbolic-full-name @{u}`
 
 ## graphviz
 - [gravizo](http://www.gravizo.com/)
