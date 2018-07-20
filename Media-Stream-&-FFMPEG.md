@@ -53,7 +53,8 @@
   > `ffmpeg -i desktop.mp4 -vf "[in]drawtext=fontfile=fontsize=40:fontcolor=yellow:x=(w-text_w)/2:y=h/2:textfile='test.txt':fontfile=c\\:/Windows/Fonts/arial.ttf:enable='between(t,5,15)' [out]" -c:v libx264 -t 20 output.mp4`
    
 - transcode video with hardware encoder and decoder.
-  > `ffmpeg.exe -hwaccel cuvid -c:v h264_cuvid -ss 0:2:00 -i test.mp4 -t 0:5:0 -c:v hevc_nvenc -preset slow output.mkv`
+  > - `ffmpeg.exe -hwaccel cuvid -c:v h264_cuvid -ss 0:2:00 -i test.mp4  -vf "setdar=16/9" -t 0:5:0 -c:v hevc_nvenc -preset slow output.mkv`
+  > - It needs to decode and encode to use fileter transcoding.
 
 ## Notes on Video Codec
 - Transcoding from one lossy codec to another lossy codec will never increase quality.
