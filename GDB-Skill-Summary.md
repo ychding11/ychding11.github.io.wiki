@@ -12,6 +12,7 @@
  	`AutoPtr<ATextureFunction,Atomic<ATextureFunction * __ptr64> >::operator ATextureFunction * __ptr64()`
  	`ProceduralTextureData::TextureFunction()`
  	`BuildProceduralTexture(AVirtualDevice & device, const ProceduralTextureData & textureData, mat4<float> & textureMtx)`
+- [TBBtutorial.pdf](https://www.inf.ed.ac.uk/teaching/courses/ppls/TBBtutorial.pdf)
 ## GDB commands
 - save the output of gdb commands to a file.
   > `set logging on`    
