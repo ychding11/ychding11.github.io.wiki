@@ -10,6 +10,8 @@
 
   - How C++ member function are called ?
   - How smartpointer convert to raw pointer ?
+  - How about call `BuildProceduralTexture(device, *0, textureMtx)` ?
+    - Would this be dereferenced at parameter evaluation ?
   - [TBBtutorial.pdf](https://www.inf.ed.ac.uk/teaching/courses/ppls/TBBtutorial.pdf)
 
 ## Questions
