@@ -35,12 +35,12 @@
   > - Lower number = less rounding off = higher quality.     
   > - Every block has its own QP, and ffmpeg's video decoders export this information along with the decoded video so filters can refer to it.
 
-- slice a video.
+- **slice** a video.
   - `ffmpeg -ss 03:15:00 -i input.mp4 -t 00:48:00 -vcodec copy -acodec copy output.mp4`    
   >  - The single output from the filter graph will be added to the output file automatically.    
      see [ffmpeg document](http://www.ffmpeg.org/ffmpeg.html) for details about `-filter_complex` option of ffmpeg.
 
-- overlay an image over video
+- **overlay** an image over video
   > `ffmpeg.exe -i output.mp4  -i mytest.png -filter_complex 'overlay' overlay-output.mp4`
 - overly video by filter **split, scale, and overlay**.
   > `ffmpeg -i desktop.mp4 -vf "split [v0][v1]; [v1]scale=200:200[scaled]; [v0][scaled]overlay=x=200:y=200" -c:v libx264 -t 30 output.mp4` 
@@ -52,9 +52,13 @@
 - draw text to video by filter **drawtext**.
   > `ffmpeg -i desktop.mp4 -vf "[in]drawtext=fontfile=fontsize=40:fontcolor=yellow:x=(w-text_w)/2:y=h/2:textfile='test.txt':fontfile=c\\:/Windows/Fonts/arial.ttf:enable='between(t,5,15)' [out]" -c:v libx264 -t 20 output.mp4`
    
-- transcode video with hardware encoder and decoder.
+- transcode video by **hardware codec**
   > - `ffmpeg.exe -hwaccel cuvid -c:v h264_cuvid -ss 0:2:00 -i test.mp4  -vf "setdar=16/9" -t 0:5:0 -c:v hevc_nvenc -preset slow output.mkv`
+  > - ` ffmpeg -h encoder=h264_nvenc` and  `ffmpeg -h encoder=h264_nvenc` 
   > - It needs to decode and encode to use fileter transcoding.
+
+## Hardware Accelarate
+- ` ffmpeg -h encoder=h264_nvenc` and  `ffmpeg -h encoder=h264_nvenc` check hardware encoder detailed infomation. See [ffmpeg HWAccelIntro](https://trac.ffmpeg.org/wiki/HWAccelIntro) for details.
 
 ## Notes on Video Codec
 - Transcoding from one lossy codec to another lossy codec will never increase quality.
@@ -71,8 +75,6 @@
   > - Blu-ray uses **MPEG Transport Stream** for its content. Because **MPEG Transport Stream** can carry multiple ‘programs’ in a single container. 
   > - Don’t confuse the word **MPEG** with **MPEG-1, MPEG-2, MPEG-4,** etc. The latter are compression specifications, while PS and TS are container formats. Containers have nothing to do with video quality.
 
-## Hardware Accelarate
-` ffmpeg -h encoder=h264_nvenc` and  `ffmpeg -h encoder=h264_nvenc` check hardware encoder detailed infomation. See [ffmpeg HWAccelIntro](https://trac.ffmpeg.org/wiki/HWAccelIntro) for details.
 
 ## Reference
 - [ffmpeg manual](http://www.ffmpeg.org/ffmpeg.html)
