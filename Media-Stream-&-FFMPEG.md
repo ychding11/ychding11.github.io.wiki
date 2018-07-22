@@ -26,7 +26,9 @@
   - **Not all** pixels are **square pixels**.
 
 - [ffmpeg delogo and removelogo filter](https://lists.ffmpeg.org/pipermail/ffmpeg-user/2013-April/014841.html)
-- speedup a video    
+- concatenate multiple video by **cancat**
+  -  `ffmpeg -i opening.mkv -i episode.mkv -i ending.mkv -filter_complex "[0:v] [0:a] [1:v] [1:a] [2:v] [2:a] concat=n=3:v=1:a=1 [v] [a]"   -map "[v]" -map "[a]" output.mkv`
+- **speedup** a video    
   - `ffmpeg -i input.mkv -filter:v "setpts=0.25*PTS" output.mkv`
   >  - The filter works by changing the presentation timestamp (PTS) of each video frame.
   >  - For example, if there are two succesive frames shown at timestamps 1 and 2, and you want to speed up the video, those timestamps need to become 0.5 and 1, respectively. 
