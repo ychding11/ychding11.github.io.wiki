@@ -1,12 +1,17 @@
 ## git
+### config
 - git check configure info:  
   - `git config --local --list`
 - git modify configure info: 
   - `git config --local -e`
+### branch
 - git list all branches, local and remote: 
   - `git branch -a`
 - git list all local branches: 
   - `git branch --list`
+- git create a branch and check out to this newly created branch
+  -  `git checkout -b branch_name`
+### status both local and remote
 - git **update remote refs** to check local repo status:
   - `git remote -v update`
   - `git status`
