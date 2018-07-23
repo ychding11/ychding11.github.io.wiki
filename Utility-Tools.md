@@ -9,9 +9,17 @@
   - `git branch -a`
 - git list all local branches: 
   - `git branch --list`
-- git create a branch and check out to this newly created branch
+- git **create** a branch and **check out** to this newly created branch
   -  `git checkout -b branch_name`
-### status both local and remote
+## tag
+- git **create** a branch and **check out** to this newly created branch from a certain tag
+  -  `git checkout -b test 3.4.0`
+- show all available tags in repo
+  - `git tag -l`
+- show a specific tag's time
+  -  `git log -1 --format=%ai 3.4.0`
+
+### status at both local and remote
 - git **update remote refs** to check local repo status:
   - `git remote -v update`
   - `git status`
