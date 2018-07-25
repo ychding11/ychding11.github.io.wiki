@@ -23,6 +23,7 @@
 
 ## Questions
 - How to debug inline function in VS ? 
+  - how to tell compiler ignore the inline hint and treat it as a regular function call ?
 
 ## C++ Resources
 - [C++ FAQ](https://isocpp.org/faq)
