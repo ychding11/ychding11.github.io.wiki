@@ -1,5 +1,11 @@
+### DX11 report "DXGI_ERROR_DEVICE_REMOVED" switching from HW Device to WARP
+- Microsoft's [advice about device removed](https://docs.microsoft.com/en-us/previous-versions/windows/apps/dn458383(v=win.10)#instructions)
+- How should app handle this event gracefully with constrains of performance ?
+- Should be Graphic Library's responsibility to handle this event ?
+  - Is Graphic Library capable of this ?
+- Does it definitely report "device removed" when switching from HW to Warp at any circumstance?
 ### NULL Pointer Crash with TBB involved
-- call stack   
+- Call stack is different with ordinary NULL Pointer Crash
 `tbb::internal::machine_load_store<__int64,8>::load_with_acquire(const volatile __int64 & location)`   
 `tbb::internal::__TBB_load_with_acquire<__int64>(const volatile __int64 & location)`   
 `tbb::internal::atomic_impl<ATextureFunction * __ptr64>::operator ATextureFunction * __ptr64()`   
