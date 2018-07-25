@@ -1,5 +1,6 @@
 ### DX11 report "DXGI_ERROR_DEVICE_REMOVED" switching from HW Device to WARP
 - Microsoft's [advice about device removed](https://docs.microsoft.com/en-us/previous-versions/windows/apps/dn458383(v=win.10)#instructions)
+  - [dxgi error table](https://docs.microsoft.com/en-us/windows/desktop/direct3ddxgi/dxgi-error)
 - How should app handle this event gracefully with constrains of performance ?
 - Should be Graphic Library's responsibility to handle this event ?
   - Is Graphic Library capable of this ?
