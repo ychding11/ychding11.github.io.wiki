@@ -1,6 +1,7 @@
 ### Intrinsics in VS2015
-
-- [IntrinsicsGuide](https://software.intel.com/sites/landingpage/IntrinsicsGuide/#techs=SSE2&expand=1160)
+- Intrinsics allow a programmer to utilize single instruction, multiple data (SIMD) instructions to perform multiple operations in parallel.
+  - [how-to-use-intrinsics in intel C++ Compiler](https://software.intel.com/en-us/articles/how-to-use-intrinsics)
+- [IntrinsicsGuide@intel](https://software.intel.com/sites/landingpage/IntrinsicsGuide/#techs=SSE2&expand=1160)
 
 ### DX11 report "DXGI_ERROR_DEVICE_REMOVED" switching from HW Device to WARP
 - Microsoft's [advice about device removed](https://docs.microsoft.com/en-us/previous-versions/windows/apps/dn458383(v=win.10)#instructions)
