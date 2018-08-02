@@ -1,3 +1,5 @@
+### How to solve Graphic Performance issue
+
 ### Intrinsics in VS2015
 - Intrinsics allow a programmer to utilize single instruction, multiple data (SIMD) instructions to perform multiple operations in parallel.
   - [how-to-use-intrinsics in intel C++ Compiler](https://software.intel.com/en-us/articles/how-to-use-intrinsics)
