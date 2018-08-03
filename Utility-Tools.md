@@ -9,8 +9,12 @@
   - `git branch -a`
 - git list all local branches: 
   - `git branch --list`
-- git **create** a branch and **check out** to this newly created branch
+- git **create** a branch and **check out**  something to the newly created branch
   -  `git checkout -b branch_name`
+  -  `git checkout -b branch_name tag-name`
+  -  `git checkout -b branch_name commit-id`
+  -  `git checkout -b branch_name remote-branch-name`
+
 ## tag
 - git **create** a branch and **check out** to this newly created branch from a certain tag
   -  `git checkout -b test 3.4.0`
