@@ -1,4 +1,7 @@
 ## git
+
+---
+
 ### config
 - git check configure info:  
   - `git config --local --list`
@@ -14,6 +17,10 @@
   -  `git checkout -b branch_name tag-name`
   -  `git checkout -b branch_name commit-id`
   -  `git checkout -b branch_name remote-branch-name`
+
+## log
+- grep git commit message from all branches
+  - `git log --all --grep="1.4.203"`
 
 ## tag
 - git **create** a branch and **check out** to this newly created branch from a certain tag
