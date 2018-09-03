@@ -1,4 +1,10 @@
-### How to solve Graphic Performance issue
+### How to develop new features
+
+### How to cooperate between teams
+
+### How to Analyze Graphic Performance issue
+- It is important to do overview analysis first by analysis tools.
+- It should avoid detailed analysis at first time.
 
 ### Intrinsics in VS2015
 - Intrinsics allow a programmer to utilize single instruction, multiple data (SIMD) instructions to perform multiple operations in parallel.
