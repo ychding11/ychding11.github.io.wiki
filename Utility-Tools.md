@@ -51,7 +51,13 @@
   - ` xcodebuild -scheme <your_scheme_name> build`
 - more reference
   - [command line with xcode](https://developer.apple.com/library/archive/technotes/tn2339/_index.html)
-  
+### shortcuts
+- build a single source file.
+  - 'CTRL + COMMAND + B`
+- check git commit history
+ - `shift+command+alt+Enter`, go to version editor
+ - `command+enter`, go back to standard editor
+
 ## graphviz
 - [gravizo](http://www.gravizo.com/)
 - [graphviz](https://www.graphviz.org/)
