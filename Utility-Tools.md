@@ -44,6 +44,12 @@
 - a good utility for git on Mac OS.
   - [git-bash-for-mac](https://github.com/fabriziocucci/git-bash-for-mac) 
 
+## graphviz
+- [gravizo](http://www.gravizo.com/)
+- [graphviz](https://www.graphviz.org/)
+- [graphviz@youtube](https://www.youtube.com/watch?v=JXfobuvyFOA)
+- [using-graphviz-drawing](http://icodeit.org/2015/11/using-graphviz-drawing/)
+
 ## xcode
 -  list info about xcode project
   - `xcodebuild -list -project MyProject.xcodeproj`
@@ -57,9 +63,3 @@
 - check git commit history
  - `shift+command+alt+Enter`, go to version editor
  - `command+enter`, go back to standard editor
-
-## graphviz
-- [gravizo](http://www.gravizo.com/)
-- [graphviz](https://www.graphviz.org/)
-- [graphviz@youtube](https://www.youtube.com/watch?v=JXfobuvyFOA)
-- [using-graphviz-drawing](http://icodeit.org/2015/11/using-graphviz-drawing/)
