@@ -58,6 +58,8 @@
 - more reference
   - [command line with xcode](https://developer.apple.com/library/archive/technotes/tn2339/_index.html)
 ### shortcuts
+- go back to dock
+  - `ctrl+F3`
 - build a single source file.
   - 'CTRL + COMMAND + B`
 - check git commit history
