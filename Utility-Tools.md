@@ -61,5 +61,5 @@
 - build a single source file.
   - 'CTRL + COMMAND + B`
 - check git commit history
- - `shift+command+alt+Enter`, go to version editor
- - `command+enter`, go back to standard editor
+  - `shift+command+alt+Enter`, go to version editor
+  - `command+enter`, go back to standard editor
