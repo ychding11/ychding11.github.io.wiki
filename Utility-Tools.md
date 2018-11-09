@@ -77,3 +77,14 @@
   - IDEs can index the output of the compiler during compiling
   - compiler can offer source code indexing, syntax checking, and other features
 - [Clang](https://en.wikipedia.org/wiki/Clang)
+### Objective-C
+- In Objective-C one does not call a method; one sends a message.
+  - message-passing system has no type checking. 
+  - the receiver is not guaranteed to respond to a message.
+  - In a Simula-style language, the method name is in most cases bound to a section of code  by the compiler. 
+  - In Smalltalk and Objective-C, the target of a message is resolved at runtime, receiving object interpreting message.
+- Objective-C derives its object syntax from Smalltalk
+  - the syntax for object-oriented features is an implementation of Smalltalk-style messaging
+- Objective-C is a thin layer atop C, and is a "strict superset" of C.
+  - compile any C program with an Objective-C compiler
+  - freely include C language code within an Objective-C class
