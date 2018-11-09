@@ -68,6 +68,8 @@
   - `shift+command+alt+Enter`, go to version editor
   - `command+enter`, go back to standard editor
 ### Clang
+- Clang is intended to work atop LLVM.
+- Clang is easy to embed into other applications.
 - Clang also maintains ABI compatibility with GCC-generated object code. 
 - Clang is designed to be highly compatible with GCC.
 - Clang only compiles C-like languages, such as C, C++, Objective-C, Objective-C++, OpenCL, and CUDA.
