@@ -67,3 +67,11 @@
 - check git commit history
   - `shift+command+alt+Enter`, go to version editor
   - `command+enter`, go back to standard editor
+### Clang
+- Clang also maintains ABI compatibility with GCC-generated object code. 
+- Clang is designed to be highly compatible with GCC.
+- Clang only compiles C-like languages, such as C, C++, Objective-C, Objective-C++, OpenCL, and CUDA.
+- Clang retains more information during the compiling process than GCC to preserve the overall form of the original code.
+  - IDEs can index the output of the compiler during compiling
+  - compiler can offer source code indexing, syntax checking, and other features
+- [Clang](https://en.wikipedia.org/wiki/Clang)
