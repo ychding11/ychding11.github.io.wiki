@@ -1,3 +1,10 @@
+### Control Optimization on Windows
+
+```
+// Only apply to single function
+#pragma optimize( "", off )
+#pragma optimize( "", on )
+```
 ### How to develop new features
 
 ### How to cooperate between teams
