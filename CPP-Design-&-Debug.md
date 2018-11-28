@@ -1,4 +1,8 @@
 ### new concept in c++ 11
+- [@autoreleasepool](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/MemoryMgmt/Articles/mmAutoreleasePools.html)
+  - It is not a c++ 11 feature. It is a mix programming of C++ and Objective-C.
+  - So the code should be compiled by Clang ? 
+  - In which cases, auto release pool is needed ? There is an explanation in page above. 
 - [inline, __inline, and __forceinline](https://msdn.microsoft.com/library/355f120c-2847-4608-ac04-8dda18ffe10c)
   - use case, pros & cons included.
 - [The Token Pasting (##) Operator](https://complete-concrete-concise.com/programming/c/preprocessor-the-token-pasting-operator/)
