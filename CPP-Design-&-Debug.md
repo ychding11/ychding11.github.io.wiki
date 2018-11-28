@@ -1,5 +1,10 @@
+### new concept in c++ 11
+- [inline, __inline, and __forceinline](https://msdn.microsoft.com/library/355f120c-2847-4608-ac04-8dda18ffe10c)
+  - use case, pros & cons included.
+- [The Token Pasting (##) Operator](https://complete-concrete-concise.com/programming/c/preprocessor-the-token-pasting-operator/)
+  - How about the generated new token is invalid ? It depends on compilers.
+  - Examples in page is very inspired.
 ### Control Optimization on Windows
-
 ```
 // Only apply to single function
 #pragma optimize( "", off )
