@@ -1,4 +1,11 @@
 ### new concept in c++ 11
+- [C++ Core Guidelines@github](https://github.com/isocpp/CppCoreGuidelines/blob/04537cdb111458254f321c7e7f4fcbea3736a5a2/CppCoreGuidelines.md#Rh-override)
+- [pure virtual function, override, final](https://arne-mertz.de/2015/12/modern-c-features-override-and-final/)
+  - override virtual or pure virtual explicitly is encouraged.
+  - final prohibits override virtual function in subclass or extends parent class.
+    - key word: **final override, override final** are the same.
+  - It make scene that pure virtual function has its definition. 
+    - common parts are shared in all subclasses.
 - [@autoreleasepool](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/MemoryMgmt/Articles/mmAutoreleasePools.html)
   - It is not a c++ 11 feature. It is a mix programming of C++ and Objective-C.
   - So the code should be compiled by Clang ? 
