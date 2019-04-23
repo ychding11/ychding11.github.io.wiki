@@ -28,6 +28,11 @@
 ### How to Analyze Graphic Performance issue
 - It is important to do overview analysis first by analysis tools.
 - It should avoid detailed analysis at first time.
+### Microsoft specific attribute for C++
+A variable’s **storage class** gives information about the storage location of variable in memory, default initial value, scope of the variable and it’s lifetime. Storage class specifiers supported in C++ are **auto, register, static, extern and mutable** .
+- [Extended attribute grammar in Microsoft](https://docs.microsoft.com/en-us/cpp/cpp/declspec?view=vs-2019) specifying storage-class information uses the **__declspec** keyword. For Example, 
+` __declspec(deprecated("** this is a deprecated function **")) void func2(int) {} `
+- [C++ Standard Attribute](https://docs.microsoft.com/en-us/cpp/cpp/attributes?view=vs-2019)
 
 ### Intrinsics in VS2015
 - Intrinsics allow a programmer to utilize single instruction, multiple data (SIMD) instructions to perform multiple operations in parallel.
