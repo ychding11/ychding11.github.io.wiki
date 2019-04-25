@@ -1,4 +1,5 @@
 ### new concept in c++ 11
+- std::mutex is neither copyable nor movable. So Do NOT use it as a class member.
 - [C++ Core Guidelines@github](https://github.com/isocpp/CppCoreGuidelines/blob/04537cdb111458254f321c7e7f4fcbea3736a5a2/CppCoreGuidelines.md#Rh-override)
 - [pure virtual function, override, final](https://arne-mertz.de/2015/12/modern-c-features-override-and-final/)
   - override virtual or pure virtual explicitly is encouraged.
