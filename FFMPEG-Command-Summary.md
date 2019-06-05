@@ -88,3 +88,7 @@
 - [Screen Capture DirectShow source filter](http://www.umediaserver.net/components/index.html)
 - [ts-transport-stream-mpts-spts](https://www.headendinfo.com/ts-transport-stream-mpts-spts/)
 - [program-stream-vs-transport-stream-the-simple-difference](https://wolfcrow.com/blog/program-stream-vs-transport-stream-the-simple-difference/)
+- Transcoding
+  - https://stackoverflow.com/questions/39473434/ffmpeg-command-for-faster-encoding-at-a-decent-bitrate-with-smaller-file-size
+  - https://forum.videohelp.com/threads/389090-Slow-video-transcoding-ffmpeg-h264-0-6-fps
+  - http://ntown.at/knowledgebase/cuda-gpu-accelerated-h264-h265-hevc-video-encoding-with-ffmpeg/
