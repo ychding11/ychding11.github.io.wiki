@@ -60,6 +60,7 @@
   - ` ffmpeg -h encoder=h264_nvenc` and  `ffmpeg -h encoder=h264_nvenc` 
   - It needs to decode and encode to use fileter transcoding.
   - `ffmpeg -threads 8 -hwaccel cuvid -ss 0:38:0 -i input.mp4 -b:v 500K -vf scale=620:-1 -c:v hevc_nvenc -preset fast output.mp4`
+  -  `-vf "crop=1280:(720-40*2):0:40,scale=600:-1"`
 
 ## Hardware Accelarate
 - ` ffmpeg -h encoder=h264_nvenc` and  `ffmpeg -h encoder=h264_nvenc` check hardware encoder detailed infomation. See [ffmpeg HWAccelIntro](https://trac.ffmpeg.org/wiki/HWAccelIntro) for details.
