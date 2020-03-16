@@ -1,0 +1,1 @@
+- relation between Primitive Component, static mesh, mesh batch ?
