@@ -1,1 +1,3 @@
 - relation between Primitive Component, static mesh, mesh batch ?
+- UE uses View Frustum culling and Hardware Occlusion Queries (Dynamic Occlusion) by default for any project
+  - Each Actor in the level has its own settings for draw distance, you can set a minimum and maximum draw distance from the camera (in Unreal Units) for which this Actor should be rendered.
