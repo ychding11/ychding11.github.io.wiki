@@ -3,3 +3,26 @@
   - draw distance culling is set in actor level. you can set a minimum and maximum draw distance from the camera (in Unreal Units) for which this Actor should be rendered.
 
 - This [post](https://www.orfeasel.com/using-delegates/) gives a brief introduce(basic ideas) to **delegates** in UE4.
+- static mesh draw list in **FScene**.  order of executing the draw list. when a stataic mesh in more than one list, VB and IB is shared ?
+```
+	/** hit proxy draw list (includes both opaque and translucent objects) */
+	TStaticMeshDrawList<FHitProxyDrawingPolicy> HitProxyDrawList;
+
+	/** hit proxy draw list, with only opaque objects */
+	TStaticMeshDrawList<FHitProxyDrawingPolicy> HitProxyDrawList_OpaqueOnly;
+
+	/** draw list for motion blur velocities */
+	TStaticMeshDrawList<FVelocityDrawingPolicy> VelocityDrawList;
+
+	/** Draw list used for rendering whole scene shadow depths. */
+	TStaticMeshDrawList<FShadowDepthDrawingPolicy<false> > WholeSceneShadowDepthDrawList;
+
+	/** Draw list used for rendering whole scene reflective shadow maps.  */
+	TStaticMeshDrawList<FShadowDepthDrawingPolicy<true> > WholeSceneReflectiveShadowMapDrawList;
+```
+
+
+
+
+
+
