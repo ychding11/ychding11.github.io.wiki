@@ -21,8 +21,8 @@
 	TStaticMeshDrawList<FShadowDepthDrawingPolicy<true> > WholeSceneReflectiveShadowMapDrawList;
 ```
 
-
-
-
-
+* void FPrimitiveSceneInfo::AddStaticMeshes(FRHICommandListImmediate& RHICmdList, bool bAddToStaticDrawLists) loop all static meshes in a Primitive Component and add it to static draw lists and StaticMeshes in FScene.
+* void FStaticMesh::AddToDrawLists(FRHICommandListImmediate& RHICmdList, FScene* Scene) add static mesh into different static mesh draw lists in FScene by different **Drawing Policy Factories** .
+* void FShadowDepthDrawingPolicyFactory::AddStaticMesh(FScene* Scene,FStaticMesh* StaticMesh)
+* Scene->WholeSceneShadowDepthDrawList.AddMesh(...) add static mesh into certain static draw list in FScene.
 
