@@ -32,3 +32,14 @@
 
 - Depth Priority Group 
 
+## Temp record
+- LibraryBuilder.cpp::wmain()
+- int SaveOGSFragmentsLibrary( const wchar_t* filename )
+- bool FragmentsLibrary::InitFragmentLibrary()
+- bool InitVisualEffectsInLibrary()
+- static bool InitShaderFileContainer() 
+
+--- 
+
+- bool ScriptInterpreter::RenderFragment(AFragment* sceneEffect) dispatch render work to corresponding Fragment by Fragment type.
+- bool ScriptFragment::Render( ScriptInterpreter* interp )  iterate all commands in Script Fragment and execute one by one.  `(*(mCommandMap[ pCmd->InternalID() ]))( pCmd, interp );` each command has one corresponding call back function.
