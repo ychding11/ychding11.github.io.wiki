@@ -14,4 +14,6 @@
 
 ---
 
-- Resource usage is specified when creation.
+- Resource usage is specified when creation. 
+- Buffer sharing mode is specified when creation in case the buffer would be used in multiple command queue.
+- Buffer view is used to interpret the buffer data to shader in a certain format. Not all buffer can have a buffer view.
