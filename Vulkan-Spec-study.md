@@ -22,4 +22,5 @@
 - Buffer view is used to interpret the buffer data to shader in a certain format. Not all buffer can have a buffer view.
 
 - Vulkan requires an **"command buffer pool"** from which **command buffer** created. It would reuse created command buffer. So an explicit pool is in use.
+- Resource creation has a certain pattern: VkXXXXCreateInfo object encodes info required and transfer as parameter into resource creation API such as **vkCreateCommandPool()** .
 
