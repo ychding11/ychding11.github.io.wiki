@@ -17,4 +17,6 @@
 - Buffer(Resource) usage is specified when creation. For example **VK_BUFFER_USAGE_TRANSFER_SRC_BIT** (specify resource can be used as a copy source)  
 - Buffer sharing mode is specified when creation in case the buffer would be used in multiple command queue.
 - Vulkan use **VkMemoryRequirements structure** to represent the memory info (size, alignment, flag bits) of the resource object.
+- Buffer object and Device memory object are separated explicitly. So that they can be bound flexisibly.
 - Buffer view is used to interpret the buffer data to shader in a certain format. Not all buffer can have a buffer view.
+
