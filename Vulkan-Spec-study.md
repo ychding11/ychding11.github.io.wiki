@@ -23,4 +23,5 @@
 
 - Vulkan requires an **"command buffer pool"** from which **command buffer** created. It would reuse created command buffer. So an explicit pool is in use.
 - Resource creation has a certain pattern: VkXXXXCreateInfo object encodes info required and transfer as parameter into resource creation API such as **vkCreateCommandPool()** .
+- Vulkan replaces Texture with Image. Each image subresource has its own Image Layout. Image Layout is a performance hint to Hardware. It matches with Hardware's access type. For example, depth read/write access, copy source, copy destination, color read/write access(VK_IMAGE_LAYOUT_COLOR_ATTACHMENT_OPTIMAL). When an image subresource has multiple purposes, it needs to transition between different Image Layout. Image Layout is a concept which is not in DX12 or Metal.
 
