@@ -8,3 +8,6 @@
 
 ## reference
 - [Lambda, filter, reduce and map](https://www.python-course.eu/lambda.php)
+
+- javascript have two execute context: global execute context, function execute context.  there is always an execute context when running javascript.  execute context maintains lots of information to track the execute of the javascript code. these information maybe be visited by user.
+- the meaning of keyword this is complicated in [javascript](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this)
