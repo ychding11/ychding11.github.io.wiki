@@ -6,6 +6,11 @@
 
 - The general syntax of a lambda function is quite simple: `lambda argument_list: expression`. The argument list consists of a comma separated list of arguments and the expression is an arithmetic expression using these arguments. You can assign the function to a variable to give it a name. 
 
+- a namespace for globals and for locals
+- code object
+- frame object
+- thread state
+- https://tech.blog.aknin.name/category/my-projects/pythons-innards/page/1/
 ## reference
 - [Lambda, filter, reduce and map](https://www.python-course.eu/lambda.php)
 
