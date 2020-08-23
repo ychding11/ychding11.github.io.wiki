@@ -1,48 +1,31 @@
 ## git
 ### config
-- git check configure info:  
-  - `git config --local --list`
-- git modify configure info: 
-  - `git config --local -e`
+- git check configure info:  `git config --local --list`
+- git modify configure info: `git config --local -e`
 ### rebase
-- git rebase is useful, it creates new commit based on user's pick.
-  - `git rebase -i commit-id`
+- git rebase is useful, it creates new commit based on user's pick. `git rebase -i commit-id`
 ### branch
-- git list all branches, local and remote: 
-  - `git branch -a`
-- git list all local branches: 
-  - `git branch --list`
-- git branch rename
-  - `git branch -m new-branch-name` 
+- git list all branches, local and remote:  `git branch -a`  `git branch -avv`
+- git list all local branches: `git branch --list`
+- git branch rename `git branch -m new-branch-name` 
 - git **create** a branch and **check out**  something to the newly created branch
   -  `git checkout -b branch_name`
   -  `git checkout -b branch_name tag-name`
   -  `git checkout -b branch_name commit-id`
   -  `git checkout -b branch_name remote-branch-name`
 ### log
-- grep git commit message from all branches
-  - `git log --all --grep="1.4.203"`
+- grep git commit message from all branches `git log --all --grep="1.4.203"`
 ### tag
-- git **create** a branch and **check out** to this newly created branch from a certain tag
-  -  `git checkout -b test 3.4.0`
-- show all available tags in repo
-  - `git tag -l`
-- show a specific tag's time
-  -  `git log -1 --format=%ai 3.4.0`
+- git **create** a branch and **check out** to this newly created branch from a certain tag `git checkout -b test 3.4.0`
+- show all available tags in repo `git tag -l`
+- show a specific tag's time `git log -1 --format=%ai 3.4.0`
 ### status at both local and remote
-- git **update remote refs** to check local repo status:
-  - `git remote -v update`
-  - `git status`
-- git check the common ancestor of two branches:
-  - `git merge-base develop origin/develop`
-  -  `git merge-base @ @{u}`
-- git remove **tracked and untracked** modification:
-  - `git stash -u`, --include-untracked
-- git check local tracked upstream branch:
-  - `git rev-parse --abbrev-ref --symbolic-full-name @{u}`
+- git **update remote refs** to check local repo status: `git remote -v update` `git status`
+- git check the common ancestor of two branches: `git merge-base develop origin/develop`  `git merge-base @ @{u}`
+- git remove **tracked and untracked** modification: `git stash -u`, --include-untracked
+- git check local tracked upstream branch: `git rev-parse --abbrev-ref --symbolic-full-name @{u}`
 ### git bash for Mac
-- a good utility for git on Mac OS.
-  - [git-bash-for-mac](https://github.com/fabriziocucci/git-bash-for-mac) 
+- a good utility for git on Mac OS. [git-bash-for-mac](https://github.com/fabriziocucci/git-bash-for-mac) 
 
 ## graphviz
 - [gravizo](http://www.gravizo.com/)
