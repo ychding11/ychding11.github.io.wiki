@@ -17,6 +17,7 @@
 - grep git commit message from all branches `git log --all --grep="1.4.203"`
 - `git log -p -1` , show git diff of latest commit. [link](https://www.git-tower.com/learn/git/ebook/en/command-line/advanced-topics/diffs)
 - `git diff --staged` , only show staged difference
+- see more advanced examples for git log. [linke](https://www.atlassian.com/git/tutorials/git-log)
 ### tag
 - git **create** a branch and **check out** to this newly created branch from a certain tag `git checkout -b test 3.4.0`
 - show all available tags in repo `git tag -l`
